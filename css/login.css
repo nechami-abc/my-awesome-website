@@ -1,0 +1,52 @@
+/* עיצוב רקע העמוד המותאם לצבעי המותג */
+body {
+    background: radial-gradient(circle at center, #9d73d8 0%, #4d1c91 35%, #250a42 70%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* קופסת ההתחברות הלבנה */
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 50px rgba(255, 204, 0, 0.3);
+    animation: scaleIn 0.5s ease;
+}
+
+.login-container h2 {
+    color: var(--purple);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* עיצוב הודעת הסטטוס/התחברות */
+.status-message {
+    background-color: #e2fbe8;
+    color: #4CAF50;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+    display: none;
+    font-weight: bold;
+}
+
+/* כפתור שליחה סגול-צהוב */
+.login-btn {
+    background-color: var(--purple);
+    color: var(--yellow);
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.login-btn:hover {
+    transform: scale(1.03);
+}

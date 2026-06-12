@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #4B0082;
+    --yellow: #FFD700;
+    --dark-purple: #250a42;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--dark-purple);
+    color: var(--white);
+}
+
+.patent-container {
+    max-width: 1000px;
+    padding: 20px;
+    margin: 0 auto;
+    padding: 20px;
+
+}
+
+.product-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--dark-purple);
+    padding: 30px;
+    border-radius: 30px;
+    border: 3px solid var(--purple);
+    box-shadow: 0 20px 50px var(--yellow);
+    gap: 50px;
+    margin: 20px;
+}
+
+.video-wrapper {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.video-wrapper video {
+    width: 100%;
+}
+
+.product-info {
+    min-height: 200px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: var(--yellow);
+    margin: 20px 0;
+}
+
+.description {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+
+}
+
+.features li {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+.how-it-works {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: 2.5rem;
+    color: var(--yellow);
+    margin-bottom: 50px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.step {
+    background: var(--purple);
+    padding: 30px;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.step:hover {
+    transform: translateY(-10px);
+}
+
+.step-number {
+    background: var(--yellow);
+    color: var(--purple);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.step h3 {
+    color: var(--yellow);
+}
+
+@media screen and (max-width: 768px) {
+
+    .patent-container {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .how-it-works h2 {
+        font-size: 2.2rem;
+        margin-bottom: 40px;
+    }
+
+    .steps {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .step {
+        width: 45%;
+        min-width: 280px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .patent-container {
+        padding: 10px;
+    }
+
+    .product-card {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        margin: 10px;
+        text-align: center;
+    }
+
+
+    h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .how-it-works h2 {
+        font-size: 1.8rem;
+    }
+
+    .steps {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .step {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}

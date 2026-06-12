@@ -1,0 +1,284 @@
+:root {
+  --purple: #4B0082;
+  --yellow: #FFD700;
+  --light: #F5F5F5;
+  --accent-blue: #4FD1C5;
+  --font: 'Rubik', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: radial-gradient(circle at center, #250a42 70%);
+  padding: 16px 40px;
+}
+
+.help{
+    position: fixed;
+    background-color: rgb(255, 255, 255);
+   
+    border-radius: 0 10px 10px 0;
+    top: 50%;
+    left: 0;
+    z-index: 99999;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+      box-shadow: 0 0 10px var(--yellow);
+    padding: 5px;
+}
+.help img{
+    transition: all 0.3s ease;
+
+}
+.help img:hover{
+ transform: translateY(-5px);
+}
+.help img{
+    height: 30px;
+    width: 30px;
+    margin: 10px 0;
+}
+.logo {
+  font-size: 40px;
+  font-weight: 900;
+  color: var(--yellow);
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+  font-size: 1.5rem;
+}
+
+.nav_this {
+  background-color: #9d73d8;
+  border-radius: 70px;
+  padding: 3px 10px;
+}
+
+.nav a {
+  position: relative;
+  color: var(--light);
+  text-decoration: none;
+  font-size: 26px;
+  transition: color 0.3s ease;
+  font-family: var(--font);
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  right: 0;
+  width: 0%;
+  height: 3px;
+  background-color: var(--yellow);
+  transition: width 0.4s ease;
+  box-shadow: 0 0 10px var(--yellow);
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+.nav a:hover {
+  color: var(--yellow);
+}
+
+footer {
+  background: var(--purple);
+  color: var(--light);
+  padding: 40px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.li, b {
+  padding-top: 2px;
+  color: var(--light);
+  font-weight: 400;
+  font-size: 1.2rem;
+}
+
+li {
+  list-style: none;
+  padding-bottom: 5px;
+}
+
+.col a {
+  color: var(--light);
+  text-decoration: none;
+}
+
+.col h5 {
+  text-align: center;
+  padding: 2px;
+  color: var(--yellow);
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin: 10px;
+}
+
+
+
+.col2 {
+  text-align: center;
+}
+
+.col2 li {
+  color: var(--yellow);
+  padding-top: 10px;
+}
+
+.col2 h5 {
+  margin-bottom: 6px;
+}
+
+.nav2 a {
+  position: relative;
+  color: var(--light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav2 a:hover {
+  color: var(--yellow);
+  transform: translateY(-2px);
+  text-decoration: underline;
+}
+
+.nav2 a:hover::before{
+  
+        content: "\f060";
+        font-family: "Font Awesome 6 Free";
+       font-weight: 600;
+}
+
+.container {
+  position: relative;
+}
+
+.col1 .li::before, 
+.col2 .li::before, 
+.nav2 .li a::before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  margin-left: 8px; 
+  color: var(--yellow);
+  display: inline-block;
+}
+
+.col1 li:nth-child(1)::before { content: "\f095"; }
+.col1 li:nth-child(2)::before { content: "\f0e0"; } 
+.col1 li:nth-child(3)::before { content: "\f0ac"; } 
+
+.col2 li::before { 
+  content: "\f3c5"; 
+}
+
+#devolop {
+  position: absolute;
+  bottom: -48px;
+  left: 40%;
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+  header {
+    padding: 10px 20px;
+    flex-direction: column; 
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 30px;
+  }
+
+  .nav {
+    gap: 15px; 
+  }
+
+  .nav a {
+    font-size: 18px; 
+  }
+
+
+  .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .col {
+    width: 100%;
+    text-align: center;
+  }
+
+ 
+  #devolop {
+    position: static; 
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+    display: block;
+    font-size: 0.9rem;
+  }
+}
+@media screen and (max-width: 480px) {
+  header {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    padding: 8px 0; 
+    min-height: auto;
+    gap: 4px;
+  }
+
+  .logo {
+    font-size: 22px;
+    margin: 0;
+    line-height: 1; 
+  }
+
+  .nav {
+    gap: 8px; 
+    margin: 0;
+  }
+
+  .nav a {
+    font-size: 15px;
+    padding: 2px 5px;
+  }
+
+  .nav_this {
+    padding: 2px 6px;
+}
+}
+

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form✨</title>
+    <link rel="stylesheet" href="../css/form2.css">
+    <link rel="stylesheet" href="../css/cssAll.css">
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <style>
+        .error {
+            border-color: #ff6b6b !important;
+            background-color: #ffe0e0;
+        }
+        .error-message {
+            color: #ff6b6b;
+            font-size: 12px;
+            margin-top: 5px;
+            display: block;
+        }
+        .success-message {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+            animation: slideInRight 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <a href="../index.html" class="logo"><img src="../img/-1.png"/></a>
+    <nav class="nav">
+      <a href="../index.html">דף הבית</a>
+      <a href="../html/Proudct.html">מוצרים</a>
+      <a href="#call">צור קשר</a>
+      <a href="../index.html#about">אודות</a>
+      <a href="../html/form.html"  class="nav_this">הצטרפות</a>
+    </nav>
+  </header>
+  <main>
+    <div class="help">
+    <a href="../index.html"><img src="../gif/system-regular-140-help-center.gif" alt="help-you"/></a>
+    <a href="#call"><img src="../gif/system-regular-3-disabled.gif" alt="help-acessbility"/></a>
+  </div>
+    <section class="form-wrapper">
+    <h1>גם אתה יכול להפוך לשותף-</h1>
+    <h2>טופס הרשמה</h2>
+    <form action="../html/thanks.html" class="form">
+
+      <label for="id">תעודת זהות</label>
+      <input type="text" id="id" name="id" maxlength="9" required>
+
+      <label for="name">שם פרטי ומשפחה</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="mail">מייל</label>
+      <input type="email" id="mail" name="email" required>
+
+      <label for="phone">טלפון</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <fieldset class="no-border">
+        <legend>תיאור הרעיון</legend>
+        <textarea
+          id="idea"
+          name="idea"
+          maxlength="255"
+          placeholder="כתבו בקצרה את הרעיון שלכם"
+          required
+        ></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>קטגוריית פטנט</legend>
+        <select name="type" required>
+          <option value="">בחר קטגוריה</option>
+          <option value="אוכל">אוכל</option>
+          <option value="תחזוקת בית">תחזוקת בית</option>
+          <option value="סדר וניקיון">סדר וניקיון</option>
+          <option value="אחר">אחר</option>
+        </select>
+      </fieldset>
+
+      <button type="submit">שליחת הרעיון</button>
+    </form>
+    </section>
+    </main>
+
+
+
+  <footer id="call">
+    <div class="container">
+      <div class="row">
+        <div class="col col1">
+          <h5>צור קשר</h5>
+          <ul>
+            <li class="li">שרות לקוחות: *6043</li>
+            <li class="li">אימייל:info@patenta.com</li>
+            <li class="li">אתר: www.patenta.com</li>
+          </ul>
+        </div>
+
+
+
+
+        <div class="col col2">
+          <h5>הסניפים שלנו</h5>
+          <ul>
+            <li class="li">ירושלים</li>
+            <b class="li">מרכז הפיתוח והחזון</b>
+            <li class="li">נתניה</li>
+            <b class="li">מערך הלוגיסטי המתקדם</b>
+            <li class="li">בני ברק</li>
+            <b class="li">לב התפעול והניהול</b>
+          </ul>
+        </div>
+
+
+        <div class="col  col3">
+          <h5>ניתוב מהיר</h5>
+          <ul class="ul">
+            <nav class="nav2">
+            <li class="li"><a href="../index.html">דף הבית</a></li>
+            <li class="li"><a href="../html/Proudct.html">מוצרי פטנט חדשים</a></li>
+            <li class="li"><a href="../html/form.html">הצטרפות למעגל השותפות</a></li>
+            <li class="li"><a href="../html/des_proudct.html?id=2">פח החכם</a></li>
+            <li class="li"><a href="../index.html#about">אודותנו</a></li>
+            </nav>
+          </ul>
+        </div>
+
+      </div>
+      <p id="devolop">developer by nechami shpigler</p>
+
+    </div>
+  </footer>
+    <script src="../scripts/utils.js"></script>
+    <script src="../scripts/localStorage.js"></script>
+    <script src="../scripts/form.js"></script>
+
+</body>
+</html>
+
